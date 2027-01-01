@@ -212,6 +212,11 @@ Controls.parameters = function(value, p)
   end
 end
 
+--Radar
+Controls.universe_channel = function(value, p)
+  replace_signal(value, p.signals)
+end
+
 local function parametric(signals, bp)
   --if not bp or not bp.is_blueprint_setup() then return end
   local pattern = get_pattern_from_signals(signals)
